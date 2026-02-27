@@ -1,0 +1,84 @@
+/* Fondo tipo clima */
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #1f3b73, #2c5aa0);
+    color: rgb(235, 107, 196);
+}
+
+/* Contenedor principal */
+.forecast-container {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    overflow-x: auto;
+    gap: 2px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Cada tarjeta por hora */
+.forecast-card {
+    flex: 1;
+    min-width: 150px;
+    background: rgba(255,255,255,0.08);
+    text-align: center;
+    padding: 20px 10px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+    transition: 0.3s ease;
+}
+
+/* Hover */
+.forecast-card:hover {
+    background: rgba(255,255,255,0.15);
+    transform: translateY(-5px);
+}
+
+/* Hora */
+.hour {
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Icono */
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* Clima */
+.weather {
+    font-size: 14px;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+/* Temperatura */
+.temp {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Viento */
+.wind {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .forecast-container {
+        flex-direction: column;
+    }
+
+    .forecast-card {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+}
